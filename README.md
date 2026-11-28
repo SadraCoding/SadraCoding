@@ -15,20 +15,20 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (FUM)](https://um.ac.ir)**, one of Iran's leading research universities. I care about writing clear, reliable code, understanding systems deeply, and shipping things that actually work.
 
-- 🎓 Studying at **Ferdowsi University of Mashhad**
-- 🔭 Currently exploring: *Machine Learning, Cryptography*
-- 🌱 Currently learning: *Machine Learning*
-- 🤝 Open to: collaboration, research projects, internships
-- 🌐 Website: **[sadracoding.ir](https://sadracoding.ir)**
-- 📫 Reach me: **sadra.milanimoghaddam@mail.um.ac.ir**
+- Studying at **Ferdowsi University of Mashhad**
+- Currently exploring: *Machine Learning, Cryptography*
+- Currently learning: *Machine Learning*
+- Open to: collaboration, research projects, internships
+- Website: **[sadracoding.ir](https://sadracoding.ir)**
+- Reach me: **sadra.milanimoghaddam@mail.um.ac.ir**
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -47,7 +47,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -58,7 +58,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -71,13 +71,13 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 ---
 
-## 🎓 Education
+## Education
 
 **Ferdowsi University of Mashhad (FUM)** · Mashhad, Iran
 
 ---
 
-## 📬 Let's Connect
+## Let's Connect
 
 <div align="center">
 
