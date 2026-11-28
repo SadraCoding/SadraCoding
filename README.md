@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/wallpaper.svg" alt="Sadra Milani Moghaddam" width="100%" />
+<img src="./assets/wallpaper.jpg" alt="Sadra Milani Moghaddam" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5EEAD4&center=true&vCenter=true&width=620&lines=Student+at+Ferdowsi+University+of+Mashhad+(FUM);Turning+complex+problems+into+clean+solutions;Open+to+collaboration+%26+research+opportunities)](https://github.com/SadraCoding)
 
