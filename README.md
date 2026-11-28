@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sadra%20Milani%20Moghaddam&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Engineer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20Learner&descSize=18&descAlignY=60" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:1a1a1a,100:3d3d3d&height=220&section=header&text=Sadra%20Milani%20Moghaddam&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Engineer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20Learner&descSize=18&descAlignY=60&animation=twinkling" alt="header" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5EEAD4&center=true&vCenter=true&width=620&lines=Student+at+Ferdowsi+University+of+Mashhad+(FUM);Turning+complex+problems+into+clean+solutions;Open+to+collaboration+%26+research+opportunities)](https://github.com/SadraCoding)
 
@@ -100,6 +100,6 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 *I usually reply within a day or two.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d3d3d,50:1a1a1a,100:050505&height=120&section=footer" alt="footer" />
 
 </div>
