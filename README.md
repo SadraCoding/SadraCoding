@@ -1,75 +1,91 @@
-<div align="center" style="font-family: 'Fira Code', monospace; color: #CCCCCC;">
-  
-  <br/>
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1200&color=00FF9C&center=true&vCenter=true&width=850&lines=Hi%2C+I%27m+SadraCoding;Security+Researcher+%26+Blockchain+Researcher;Full-Stack+Developer+%7C+Ethical+AI+Builder;Cybercrime+Defender+for+Vulnerable+Communities" 
-    alt="Typing Intro" 
-    style="filter: drop-shadow(0 0 8px rgba(0, 255, 156, 0.3)); transition: transform 0.3s ease;"
-    onmouseover="this.style.transform='scale(1.02)'" 
-    onmouseout="this.style.transform='scale(1)'"
-  />
-  <br/><br/>
+<div align="center">
 
-  <div style="margin: 20px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
-    <a    
-href="https://github.com/SadraCoding" target="_blank" style="transition: filter 0.3s;">
-      <img src="https://img.shields.io/badge/GITHUB-@SadraCoding-0D0D0D?style=for-the-badge&logo=github&logoColor=00FF9C&color=0D0D0D" 
-           alt="GitHub" style="border-radius: 8px; box-shadow: 0 0 10px rgba(0,255,156,0.2);" />
-    </a>
-    <br>
-    <a href="https://huggingface.co/SadraCoding" target="_blank" style="transition: filter 0.3s;">
-      <img src="https://img.shields.io/badge/HUGGING_FACE-@SadraCoding-0D0D0D?style=for-the-badge&logo=huggingface&logoColor=00FF9C&color=0D0D0D" 
-           alt="Hugging Face" style="border-radius: 8px; box-shadow: 0 0 10px rgba(0,255,156,0.2);" />
-    </a>
-  </div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sadra%20Milani%20Moghaddam&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Engineer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20Learner&descSize=18&descAlignY=60" alt="header" />
 
-  <br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5EEAD4&center=true&vCenter=true&width=620&lines=Student+at+Ferdowsi+University+of+Mashhad+(FUM);Turning+complex+problems+into+clean+solutions;Open+to+collaboration+%26+research+opportunities)](https://github.com/YOUR_USERNAME)
 
-  <h3 style="color:#00FF9C; font-weight:bold; margin:25px 0 15px; font-size:18px; text-transform:uppercase; letter-spacing:1.2px; text-shadow: 0 0 6px rgba(0,255,156,0.4);">
-    🛡️ About
-  </h3>
-  <p style="max-width:800px; margin:0 auto 25px; line-height:1.7; font-size:15px; padding: 0 10px;">
-    I'm a <strong>Security Researcher</strong>, <strong>Blockchain Researcher</strong>, and <strong>Full-Stack Developer</strong> building ethical, privacy-first technology for vulnerable communities. My work spans 
-    <strong>deepfake detection</strong> using Vision Transformers, <strong>blockchain security</strong>, and <strong>hardware-based authentication</strong> with Zero-Knowledge Proofs. 
-    I believe technology should empower—not exploit—and I develop open-source tools to make AI and cybersecurity more transparent, accessible, and human-centered.
-  </p>
+<br/>
 
-  <br/>
+![University](https://img.shields.io/badge/Ferdowsi_University_of_Mashhad-FUM-0f766e?style=for-the-badge&logo=googlescholar&logoColor=white)
+![Location](https://img.shields.io/badge/Mashhad-Iran-1e293b?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-sadra.milanimoghaddam%40mail.um.ac.ir-2563eb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadra.milanimoghaddam@mail.um.ac.ir)
 
-  <h3 style="color:#00FF9C; font-weight:bold; margin:25px 0 15px; font-size:18px; text-transform:uppercase; letter-spacing:1.2px; text-shadow: 0 0 6px rgba(0,255,156,0.4);">
-    ⚡ Core Stack
-  </h3>
-  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px; max-width:900px; margin:0 auto; padding:14px; background:#080808; border-radius:12px; border:1px solid #002211; box-shadow: 0 0 12px rgba(0,255,156,0.1);">
-    <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,html,css,solidity&theme=dark" alt="Languages" />
-    <img src="https://skillicons.dev/icons?i=react,next,express,nodejs,tailwind,git,linux,docker,kali&theme=dark" alt="Tools & Frameworks" />
-  </div>
+</div>
 
-  <br/>
+---
 
-  <h3 style="color:#00FF9C; font-weight:bold; margin:25px 0 15px; font-size:18px; text-transform:uppercase; letter-spacing:1.2px; text-shadow: 0 0 6px rgba(0,255,156,0.4);">
-    📊 GitHub Stats
-  </h3>
-  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:18px; max-width:1000px; margin:0 auto; background:#080808; padding:16px; border-radius:12px; border:1px solid #002211; box-shadow: 0 0 12px rgba(0,255,156,0.15);">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=SadraCoding&show_icons=true&theme=radical&title_color=00FF9C&icon_color=00FF9C&bg_color=00000000&hide_border=true" alt="GitHub Stats" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SadraCoding&layout=compact&theme=radical&title_color=00FF9C&bg_color=00000000&hide_border=true&langs_count=7" alt="Top Languages" />
-  </div>
-  <br/>
-  <img 
-    height="180" 
-    src="https://streak-stats.demolab.com?user=SadraCoding&theme=radical&background=00000000&border=00FF9C&stroke=00FF9C&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" 
-    alt="GitHub Streak" 
-    style="border-radius:12px; box-shadow: 0 0 16px rgba(0,255,156,0.25); max-width:100%;"
-  />
+## 👋 About Me
 
-  <br/>
+I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (FUM)](https://um.ac.ir)**, one of Iran's leading research universities. I care about writing clear, reliable code, understanding systems deeply, and shipping things that actually work.
 
-  <h3 style="color:#00FF9C; font-weight:bold; margin:25px 0 15px; font-size:18px; text-transform:uppercase; letter-spacing:1.2px; text-shadow: 0 0 6px rgba(0,255,156,0.4);">
-    📡 Coding Activity
-  </h3>
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SadraCoding&bg_color=00000000&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&area_color=00FF9C10&hide_border=true" 
-    alt="Activity Graph" 
-    style="border-radius:12px; max-width:100%; box-shadow: 0 0 16px rgba(0,255,156,0.2);"
-  />
-  
+- 🎓 Studying at **Ferdowsi University of Mashhad**
+- 🔭 Currently exploring: *[your current focus, e.g. machine learning, backend systems, embedded]*
+- 🌱 Currently learning: *[a technology or topic]*
+- 🤝 Open to: collaboration, research projects, internships
+- 📫 Reach me: **sadra.milanimoghaddam@mail.um.ac.ir**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
+
+> ✏️ Swap these badges for the tools you actually use at [shields.io](https://shields.io) or [simpleicons.org](https://simpleicons.org).
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **[Project One](https://github.com/YOUR_USERNAME/project-one)** | One-line description of what it does and why it matters. | `Python` `FastAPI` |
+| **[Project Two](https://github.com/YOUR_USERNAME/project-two)** | One-line description of what it does and why it matters. | `React` `TypeScript` |
+| **[Project Three](https://github.com/YOUR_USERNAME/project-three)** | One-line description of what it does and why it matters. | `C++` |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0f172a" alt="Streak" />
+
+</div>
+
+---
+
+## 🎓 Education
+
+**Ferdowsi University of Mashhad (FUM)** · Mashhad, Iran
+*[Your degree / field of study] · [Years]*
+
+---
+
+## 📬 Let's Connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:sadra.milanimoghaddam@mail.um.ac.ir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+
+*I usually reply within a day or two.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+
 </div>
