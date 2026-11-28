@@ -14,7 +14,7 @@
 </div>
 
 
-<img src="./assets/divider.jpg" alt="" width="100%" />
+<img src="./assets/banner.jpg" alt="" width="100%" />
 
 
 ## About Me
