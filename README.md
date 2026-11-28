@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/wallpaper.jpg" alt="Sadra Milani Moghaddam" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sadra%20Milani%20Moghaddam&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Engineer%20%C2%B7%20Builder%20%C2%B7%20Lifelong%20Learner&descSize=18&descAlignY=60" alt="header" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5EEAD4&center=true&vCenter=true&width=620&lines=Student+at+Ferdowsi+University+of+Mashhad+(FUM);Turning+complex+problems+into+clean+solutions;Open+to+collaboration+%26+research+opportunities)](https://github.com/SadraCoding)
 
@@ -13,7 +13,9 @@
 
 </div>
 
----
+
+<img src="./assets/divider.jpg" alt="" width="100%" />
+
 
 ## About Me
 
@@ -26,7 +28,9 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 - Website: **[sadracoding.ir](https://sadracoding.ir)**
 - Reach me: **sadra.milanimoghaddam@mail.um.ac.ir**
 
----
+
+<img src="./assets/divider.jpg" alt="" width="100%" />
+
 
 ## Tech Stack
 
@@ -45,7 +49,9 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 </div>
 
----
+
+<img src="./assets/divider.jpg" alt="" width="100%" />
+
 
 ## Featured Projects
 
@@ -56,7 +62,9 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 | **[SilentInk](https://github.com/SadraCoding/SilentInk)** | Hide encrypted ZIP files inside PNG images using steganography. AES-256-GCM with PBKDF2-HMAC-SHA512 (800k iterations) and a colorized CLI. | `Python` `Steganography` `AES-GCM` |
 
 
----
+
+<img src="./assets/divider.jpg" alt="" width="100%" />
+
 
 ## GitHub Stats
 
@@ -69,13 +77,17 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 </div>
 
----
+
+<img src="./assets/divider.jpg" alt="" width="100%" />
+
 
 ## Education
 
 **Ferdowsi University of Mashhad (FUM)** · Mashhad, Iran
 
----
+
+<img src="./assets/divider.jpg" alt="" width="100%" />
+
 
 ## Let's Connect
 
