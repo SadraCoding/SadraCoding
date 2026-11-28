@@ -14,7 +14,7 @@
 </div>
 
 
-<img src="./assets/banner.jpg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/SadraCoding/SadraCoding/main/assets/banner.jpg" alt="" width="100%" />
 
 
 ## About Me
@@ -29,7 +29,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 - Reach me: **sadra.milanimoghaddam@mail.um.ac.ir**
 
 
-<img src="./assets/divider.jpg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/SadraCoding/SadraCoding/main/assets/divider.jpg" alt="" width="100%" />
 
 
 ## Tech Stack
@@ -50,7 +50,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 </div>
 
 
-<img src="./assets/divider.jpg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/SadraCoding/SadraCoding/main/assets/divider.jpg" alt="" width="100%" />
 
 
 ## Featured Projects
@@ -63,7 +63,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 
 
-<img src="./assets/divider.jpg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/SadraCoding/SadraCoding/main/assets/divider.jpg" alt="" width="100%" />
 
 
 ## GitHub Stats
@@ -78,7 +78,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 </div>
 
 
-<img src="./assets/divider.jpg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/SadraCoding/SadraCoding/main/assets/divider.jpg" alt="" width="100%" />
 
 
 ## Education
@@ -86,7 +86,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 **Ferdowsi University of Mashhad (FUM)** · Mashhad, Iran
 
 
-<img src="./assets/divider.jpg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/SadraCoding/SadraCoding/main/assets/divider.jpg" alt="" width="100%" />
 
 
 ## Let's Connect
