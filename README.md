@@ -8,6 +8,7 @@
 
 ![University](https://img.shields.io/badge/Ferdowsi_University_of_Mashhad-FUM-0f766e?style=for-the-badge&logo=googlescholar&logoColor=white)
 ![Location](https://img.shields.io/badge/Mashhad-Iran-1e293b?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![Website](https://img.shields.io/badge/Website-sadracoding.ir-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sadracoding.ir)
 [![Email](https://img.shields.io/badge/Email-sadra.milanimoghaddam%40mail.um.ac.ir-2563eb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadra.milanimoghaddam@mail.um.ac.ir)
 
 </div>
@@ -22,6 +23,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 - 🔭 Currently exploring: *[your current focus, e.g. machine learning, backend systems, embedded]*
 - 🌱 Currently learning: *[a technology or topic]*
 - 🤝 Open to: collaboration, research projects, internships
+- 🌐 Website: **[sadracoding.ir](https://sadracoding.ir)**
 - 📫 Reach me: **sadra.milanimoghaddam@mail.um.ac.ir**
 
 ---
@@ -80,6 +82,7 @@ I'm **Sadra Milani Moghaddam**, a student at **[Ferdowsi University of Mashhad (
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/Website-sadracoding.ir-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://sadracoding.ir)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:sadra.milanimoghaddam@mail.um.ac.ir)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
